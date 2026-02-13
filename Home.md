@@ -1,1 +1,1 @@
-Welcome to the talatrivia wiki!
+- [🎮 Guía de juego](Como-jugar!)
