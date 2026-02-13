@@ -1,1 +1,2 @@
 - [🎮 Guía de juego](Como-jugar!)
+- [💾 Modelo de datos](Modelo-de-datos)
